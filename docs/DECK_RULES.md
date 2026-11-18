@@ -3,11 +3,11 @@
 Every constraint the editor enforces, where it comes from in the game data, and
 how it was verified. Implemented in [`src/deck/rules.ts`](../src/deck/rules.ts).
 
-The current database is **1.2.0.3** (24 tables, 16,687 rows). Russian Guard /
+The current database is **1.2.2.1** (24 tables, 16,805 rows). Russian Guard /
 Defense Forces is specialization 12. `npm run verify` now exercises the actual
 resolver, rules, generator and encrypted codec against all 30 playable
 specialization pairs, even when no game-exported sample decks are present.
-It also checks all 540 unit cards, 2,046 options and referenced asset paths.
+It also checks all 545 unit cards, 2,051 options and referenced asset paths.
 
 The two sample battlegroups in [`/samples`](../samples) are the calibration
 set: both are complete, in-game-legal decks, and both come to **exactly 10000
@@ -88,7 +88,7 @@ card. `MaxAvailabilityXp1..3` are veterancy tiers and are 0 throughout the
 shipped data.
 
 - A deck's pool is the **union** of its two specs' rows. No unit appears under
-  two specializations of the same country in build 1.2.0.3, so no merge rule is
+  two specializations of the same country in build 1.2.2.1, so no merge rule is
   exercised; the code takes the larger limit if that ever changes.
 - The category tab of a unit is `Units.CategoryType`.
 - `count ≤ MaxAvailabilityXp0`.
