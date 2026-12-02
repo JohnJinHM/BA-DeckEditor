@@ -1,7 +1,7 @@
 # The `.dek` battlegroup file
 
 Broken Arrow saves each battlegroup as a `.dek` file (Windows:
-`%USERPROFILE%\Documents\Broken Arrow\Decks\`). This documents the container,
+`%USERPROFILE%\AppData\LocalLow\SteelBalalaikaStudio\BrokenArrow\Decks\`). This documents the container,
 the JSON inside it, and how both were recovered — enough to read or write the
 files without the game.
 
@@ -9,6 +9,8 @@ Implemented in [`src/deck/dek.ts`](../src/deck/dek.ts); checked against the two
 files in [`/samples`](../samples) by
 [`scripts/verify-dek.mjs`](../scripts/verify-dek.mjs) and
 [`scripts/e2e-roundtrip.mjs`](../scripts/e2e-roundtrip.mjs).
+
+A 1.3.0 in-game export totaling 10,000 points passed the category and slot checks. Importing and exporting it via the production UI preserved all decoded values. Only the ordering of modification entries changed.
 
 ## 1. Container
 

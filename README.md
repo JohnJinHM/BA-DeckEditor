@@ -1,6 +1,6 @@
 # [BA-DeckEditor](https://johnjinhm.github.io/BA-DeckEditor/)
 
-**Data build: 1.2.2.1** — 545 units, 24 tables, 16,805 rows; includes DLC3 Russian Guard.
+**Game data 1.3.0** · 547 units across 24 tables and 16,829 rows. Includes the December weapon, ammunition and loadout changes.
 
 Build **Broken Arrow battlegroups** in the browser — pick a nation and two
 specializations, fill the category slots under the game's own point and
